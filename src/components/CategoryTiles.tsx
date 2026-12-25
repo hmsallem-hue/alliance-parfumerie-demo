@@ -6,9 +6,9 @@ type Props = { onSelect: (category: Category) => void }
 /* Photo tiles per category. The photo lives in public/images/categories/;
    if it is missing, the tile keeps its gradient, so the page never shows a broken image. */
 const tiles: { id: Category; label: string; blurb: string; src: string; tint: string }[] = [
-  { id: 'parfum', label: 'Parfums', blurb: 'Eaux de parfum et de nuit', src: '/images/categories/parfum.jpg', tint: '#d9b8c4' },
-  { id: 'soin', label: 'Soins', blurb: 'Crèmes et sérums pour la peau', src: '/images/categories/soin.jpg', tint: '#f1e4d6' },
-  { id: 'maquillage', label: 'Maquillage', blurb: 'Rouges, palettes et teintes', src: '/images/categories/maquillage.jpg', tint: '#e9cfc3' },
+  { id: 'parfum', label: 'Parfums', blurb: 'Eaux de parfum et de nuit', src: `${import.meta.env.BASE_URL}images/categories/parfum.jpg`, tint: '#d9b8c4' },
+  { id: 'soin', label: 'Soins', blurb: 'Crèmes et sérums pour la peau', src: `${import.meta.env.BASE_URL}images/categories/soin.jpg`, tint: '#f1e4d6' },
+  { id: 'maquillage', label: 'Maquillage', blurb: 'Rouges, palettes et teintes', src: `${import.meta.env.BASE_URL}images/categories/maquillage.jpg`, tint: '#e9cfc3' },
 ]
 
 export function CategoryTiles({ onSelect }: Props) {
