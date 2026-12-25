@@ -24,6 +24,10 @@ npm run build   # vérification TypeScript + build de production
 
 - `emil-design-eng` — Emil Kowalski (MIT), micro-interactions et détails d'interface.
 - `taste-*` — TasteSkill (MIT), règles anti-« slop » pour l'UI.
+- `react-three-fiber` — R3F (MIT, freshtechbro/claudedesignskills), pour la scène 3D.
+- `liquid-glass` — Apple Liquid Glass (MIT, xenitV1/liquid-glass-skill), tokens et refraction web.
+- `rocaille-shader` — Rocaille (MIT, tdimino/claude-code-minoan), mode « liquid-logo ».
+- ShaderGradient : pas de skill ; la bibliothèque `@shadergradient/react` est utilisée comme dépendance.
 
 ## À faire avant une vraie mise en ligne
 
