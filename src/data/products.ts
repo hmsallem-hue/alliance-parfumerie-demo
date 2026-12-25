@@ -18,8 +18,8 @@ export const categoryLabels: Record<Category, string> = {
 
 export const products: Product[] = [
   {
-    id: 'nuit-ondine',
-    name: 'Eau de nuit Ondine',
+    id: 'nuit-ambree',
+    name: 'Eau de nuit Ambrée',
     category: 'parfum',
     price: 95,
     size: '50 ml',

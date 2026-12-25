@@ -27,7 +27,7 @@ export function CartDrawer({ open, items, onClose, onRemove }: Props) {
             role="dialog"
             aria-modal="true"
             aria-label="Panier"
-            className="fixed top-0 right-0 z-50 flex h-dvh w-full max-w-sm flex-col bg-cream p-6 shadow-2xl"
+            className="fixed top-0 right-0 z-50 flex h-dvh w-full max-w-sm flex-col bg-ground p-6 shadow-2xl"
             initial={{ x: '100%' }}
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
@@ -35,7 +35,7 @@ export function CartDrawer({ open, items, onClose, onRemove }: Props) {
           >
             <div className="flex items-center justify-between">
               <h2 className="font-display text-3xl">Votre panier</h2>
-              <button type="button" onClick={onClose} className="text-sm underline underline-offset-4">
+              <button type="button" onClick={onClose} className="text-sm underline underline-offset-4 transition-transform duration-150 active:scale-[0.96]">
                 Fermer
               </button>
             </div>
@@ -62,7 +62,7 @@ export function CartDrawer({ open, items, onClose, onRemove }: Props) {
               <span>Total</span>
               <span className="font-medium">{total} €</span>
             </div>
-            <button type="button" disabled className="mt-4 rounded-full bg-ink/40 px-6 py-3.5 text-sm text-cream">
+            <button type="button" disabled className="mt-4 rounded-full bg-plum/40 px-6 py-3.5 text-sm text-cream">
               Commander (démo, indisponible)
             </button>
           </motion.aside>

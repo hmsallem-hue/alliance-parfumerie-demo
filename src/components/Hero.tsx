@@ -37,29 +37,33 @@ export function Hero() {
 
       <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 md:grid-cols-2">
         <div>
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-ink">Parfumerie & cosmétiques</p>
+          <h1 className="sr-only">Alliance parfumerie</h1>
+          <p className="text-base font-medium text-ink">Parfumerie & cosmétiques</p>
           <div className="mt-6">
-            <LiquidLogo text="Ondine" />
+            <LiquidLogo />
           </div>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-ink">
             Des parfums d'auteur, des soins qui respectent la peau et du maquillage pensé pour durer.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href="#collection" className="rounded-full bg-ink px-7 py-3.5 text-sm text-cream">
+            <a
+              href="#collection"
+              className="rounded-full bg-plum px-7 py-3.5 text-sm font-medium text-on-tint transition-transform duration-150 ease-out active:scale-[0.97]"
+            >
               Découvrir la collection
             </a>
-            <a href="#histoire" className="glass rounded-full px-7 py-3.5 text-sm">
+            <a
+              href="#histoire"
+              data-refract
+              className="glass glass-text rounded-full px-7 py-3.5 text-sm font-medium text-ink transition-transform duration-150 ease-out active:scale-[0.97]"
+            >
               Notre maison
             </a>
           </div>
         </div>
 
         <div className="relative h-[460px] md:h-[600px]" aria-label="Flacon de parfum en 3D">
-          <Canvas
-            camera={{ position: [0, 0.6, 7], fov: 32 }}
-            dpr={[1, 2]}
-            gl={{ alpha: true, antialias: true }}
-          >
+          <Canvas camera={{ position: [0, 0.6, 7], fov: 32 }} dpr={[1, 2]} gl={{ alpha: true, antialias: true }}>
             <BottleScene />
           </Canvas>
         </div>

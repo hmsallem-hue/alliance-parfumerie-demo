@@ -82,7 +82,7 @@ export function BottleScene() {
         {/* Perfume */}
         <mesh>
           <latheGeometry args={[liquid, 96]} />
-          <meshPhysicalMaterial color="#b8607c" roughness={0.2} metalness={0} />
+          <meshPhysicalMaterial color="#8f3f62" roughness={0.2} metalness={0} />
         </mesh>
         {/* Gold cap */}
         <mesh position={[0, 2.25, 0]}>

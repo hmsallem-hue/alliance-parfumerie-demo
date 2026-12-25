@@ -5,15 +5,16 @@ import { Hero } from './components/Hero'
 import { ProductCard } from './components/ProductCard'
 import { CartDrawer } from './components/CartDrawer'
 import { Footer } from './components/Footer'
-import { categoryLabels, products, type Category, type Product } from './data/products'
+import { products, type Category, type Product } from './data/products'
+import { refreshLiquidGlass } from './lib/refraction'
 
 type Filter = Category | 'tous'
 
 const filters: { id: Filter; label: string }[] = [
   { id: 'tous', label: 'Tous' },
-  { id: 'parfum', label: categoryLabels.parfum + 's' },
+  { id: 'parfum', label: 'Parfums' },
   { id: 'soin', label: 'Soins' },
-  { id: 'maquillage', label: categoryLabels.maquillage },
+  { id: 'maquillage', label: 'Maquillage' },
 ]
 
 export default function App() {
@@ -21,6 +22,10 @@ export default function App() {
   const [filter, setFilter] = useState<Filter>('tous')
   const [cartOpen, setCartOpen] = useState(false)
   const [toast, setToast] = useState<string | null>(null)
+
+  useEffect(() => {
+    refreshLiquidGlass()
+  }, [])
 
   useEffect(() => {
     if (!toast) return
@@ -48,7 +53,7 @@ export default function App() {
         <section id="collection" className="mx-auto max-w-7xl px-6 py-24">
           <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-xs uppercase tracking-[0.25em] text-plum/70">La collection</p>
+              <p className="text-sm text-label-2">La collection</p>
               <h2 className="font-display mt-3 text-5xl">Parfums, soins et maquillage</h2>
             </div>
             <div role="group" aria-label="Filtrer par catégorie" className="flex flex-wrap gap-2">
@@ -58,8 +63,8 @@ export default function App() {
                   type="button"
                   aria-pressed={filter === f.id}
                   onClick={() => setFilter(f.id)}
-                  className={`rounded-full px-5 py-2 text-sm transition-colors duration-200 ${
-                    filter === f.id ? 'bg-ink text-cream' : 'glass'
+                  className={`rounded-full px-5 py-2 text-sm transition-[background-color,transform] duration-200 ease-out active:scale-[0.96] ${
+                    filter === f.id ? 'bg-plum text-on-tint' : 'glass glass-text text-ink'
                   }`}
                 >
                   {f.label}
@@ -107,7 +112,7 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="glass fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full px-6 py-3 text-sm"
+            className="glass glass-text fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full px-6 py-3 text-sm"
           >
             {toast}
           </motion.div>
