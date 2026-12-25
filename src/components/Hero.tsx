@@ -1,0 +1,69 @@
+import { Canvas } from '@react-three/fiber'
+import { ShaderGradient, ShaderGradientCanvas } from '@shadergradient/react'
+import { BottleScene } from './PerfumeBottle3D'
+import { LiquidLogo } from './LiquidLogo'
+
+export function Hero() {
+  return (
+    <section id="top" className="relative isolate flex min-h-dvh items-center overflow-hidden pt-28 pb-16">
+      <div className="absolute inset-0 -z-10">
+        <ShaderGradientCanvas style={{ position: 'absolute', inset: 0 }} pointerEvents="none" fov={45} pixelDensity={1}>
+          <ShaderGradient
+            control="props"
+            type="waterPlane"
+            animate="on"
+            uSpeed={0.25}
+            uStrength={1.2}
+            uDensity={1.1}
+            uFrequency={5.5}
+            uAmplitude={1.2}
+            color1="#f6e3dc"
+            color2="#d9b8c4"
+            color3="#c9a46a"
+            grain="off"
+            lightType="3d"
+            brightness={1.1}
+            cAzimuthAngle={180}
+            cPolarAngle={80}
+            cDistance={5}
+            cameraZoom={1}
+            positionY={-0.6}
+            rotationX={-40}
+            rotationZ={-10}
+            reflection={0.1}
+          />
+        </ShaderGradientCanvas>
+      </div>
+
+      <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 md:grid-cols-2">
+        <div>
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-ink">Parfumerie & cosmétiques</p>
+          <div className="mt-6">
+            <LiquidLogo text="Ondine" />
+          </div>
+          <p className="mt-8 max-w-md text-lg leading-relaxed text-ink">
+            Des parfums d'auteur, des soins qui respectent la peau et du maquillage pensé pour durer.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <a href="#collection" className="rounded-full bg-ink px-7 py-3.5 text-sm text-cream">
+              Découvrir la collection
+            </a>
+            <a href="#histoire" className="glass rounded-full px-7 py-3.5 text-sm">
+              Notre maison
+            </a>
+          </div>
+        </div>
+
+        <div className="relative h-[460px] md:h-[600px]" aria-label="Flacon de parfum en 3D">
+          <Canvas
+            camera={{ position: [0, 0.6, 7], fov: 32 }}
+            dpr={[1, 2]}
+            gl={{ alpha: true, antialias: true }}
+          >
+            <BottleScene />
+          </Canvas>
+        </div>
+      </div>
+    </section>
+  )
+}
