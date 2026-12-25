@@ -86,12 +86,10 @@ export default function App() {
         <section id="histoire" className="bg-plum text-cream">
           <div className="mx-auto grid max-w-7xl gap-12 px-6 py-28 md:grid-cols-2 md:items-center">
             <h2 className="font-display text-5xl leading-tight">
-              Une sélection pensée comme une collection d'auteur.
+              Une sélection tunisienne, pensée comme une collection d'auteur.
             </h2>
             <p className="text-lg leading-relaxed text-cream/80">
-              Chaque parfum, chaque soin et chaque teinte est choisi pour sa qualité et sa tenue. Ici, on conseille
-              plutôt qu'on vend : pour trouver la fragrance qui vous ressemble, ou le geste de soin qui convient à
-              votre peau.
+              Néroli du Cap Bon, rose, huile d'olive, jasmin : des ingrédients de chez nous, assemblés avec soin pour la peau et les soirées de Tunis. Ici, on conseille plutôt qu'on vend.
             </p>
           </div>
         </section>

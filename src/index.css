@@ -7,12 +7,13 @@
 @theme {
   --color-ink: #2a1e24;
   --color-label-2: #6b5b63;
-  --color-ground: #f7f1eb;
+  --color-ground: #f5ece0;
   --color-surface: #ffffff;
-  --color-cream: #fbf7f2;
-  --color-plum: #5b2a44;
+  --color-cream: #fbf6ee;
+  --color-plum: #1d4f73;
   --color-on-tint: #ffffff;
-  --color-gold: #c9a46a;
+  --color-gold: #c8893b;
+  --color-terracotta: #b5532f;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Inter Variable", Inter, system-ui, sans-serif;
 }

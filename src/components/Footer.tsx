@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <p className="font-display text-4xl">Alliance</p>
           <p className="mt-1 font-display text-xl italic text-label-2">parfumerie</p>
-          <p className="mt-4 text-label-2">Parfumerie & cosmétiques.</p>
+          <p className="mt-4 text-label-2">Parfumerie & cosmétiques, Tunis.</p>
         </div>
         <nav aria-label="Pied de page" className="flex flex-col gap-2 text-sm">
           <a href="#collection" className="hover:text-plum">Collection</a>

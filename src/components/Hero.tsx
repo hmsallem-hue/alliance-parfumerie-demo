@@ -17,9 +17,9 @@ export function Hero() {
             uDensity={1.1}
             uFrequency={5.5}
             uAmplitude={1.2}
-            color1="#f6e3dc"
-            color2="#d9b8c4"
-            color3="#c9a46a"
+            color1="#f6e6cf"
+            color2="#e3b08a"
+            color3="#7fa3b8"
             grain="off"
             lightType="3d"
             brightness={1.1}
@@ -43,7 +43,7 @@ export function Hero() {
             <LiquidLogo />
           </div>
           <p className="mt-8 max-w-md text-lg leading-relaxed text-ink">
-            Des parfums d'auteur, des soins qui respectent la peau et du maquillage pensé pour durer.
+            Des parfums d'auteur inspirés de la Tunisie, des soins à l'huile d'olive et du maquillage pensé pour durer.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <a
