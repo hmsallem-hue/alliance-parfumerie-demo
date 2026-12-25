@@ -5,6 +5,7 @@ import { Hero } from './components/Hero'
 import { ProductCard } from './components/ProductCard'
 import { CartDrawer } from './components/CartDrawer'
 import { Footer } from './components/Footer'
+import { CategoryTiles } from './components/CategoryTiles'
 import { products, type Category, type Product } from './data/products'
 import { refreshLiquidGlass } from './lib/refraction'
 
@@ -49,6 +50,8 @@ export default function App() {
 
       <main>
         <Hero />
+
+        <CategoryTiles onSelect={setFilter} />
 
         <section id="collection" className="mx-auto max-w-7xl px-6 py-24">
           <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
