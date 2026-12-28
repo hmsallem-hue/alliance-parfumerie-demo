@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr" class="verrou"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alliance parfumerie</title>
+<meta name="claude:search" content="Démonstration d’un site de parfumerie et cosmétiques en trois couvertures : accueil, parfums, soins. Grands visuels de flacon, de crème et de shampoing, titre géant derrière le produit, bordeaux et rose.">
+<meta name="description" content="Alliance parfumerie : parfums, soins du visage, du corps et des cheveux.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Alliance parfumerie">
+<meta property="og:description" content="Site de démonstration : parfums, soins, cheveux.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hmsallem-hue.github.io/alliance-parfumerie-demo/">
+<meta property="og:image" content="https://hmsallem-hue.github.io/alliance-parfumerie-demo/img/partage.jpg">
+<meta name="theme-color" content="#3f0113">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/couv.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="acces.js"></script></head>
+<body data-page="accueil">
+<form class="porte" novalidate>
+  <p class="nom">Alliance</p>
+  <label for="code">Code d’accès</label>
+  <div><input id="code" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="faux"><button>Entrer</button></div>
+  <p id="faux" role="alert"></p>
+</form>
+
+<button class="bandeau" type="button" aria-pressed="false" aria-label="Parfums, soins du visage, cheveux. Venez sentir, on vous conseille. Arrêter le défilement">
+  <span class="ruban" aria-hidden="true"><span class="tour"><b>Parfums</b><b>Soins du visage</b><b>Cheveux</b><b>Venez sentir, on vous conseille</b></span></span>
+</button>
+<header><a class="logo" href="#accueil">Alliance</a>
+<nav aria-label="Principal"><a href="#parfums">Parfums</a><a href="#soins">Soins</a><a href="#boutique">Boutique</a></nav></header>
+
+<main>
+<div data-vue="accueil">
+  <section class="couv nuit">
+    <div class="scene fond"><img src="img/couv.webp" width="1440" height="1800" alt="Flacon de parfum ambré Alliance posé sur une roche, entouré de fleurs de jasmin"></div>
+    <h1 class="mot" style="--n:3.62">Alliance</h1>
+    <div class="scene devant"><img src="img/couv-devant.webp" width="1440" height="1800" alt=""></div>
+    <div class="titres"><p class="accroche">Le parfum dont on vous demandera le nom</p>
+      <a class="btn" href="#parfums">Découvrir les parfums</a></div>
+  </section>
+  <section class="nature">
+    <a href="#parfums"><img src="img/parfum.webp" width="1440" height="1800" loading="lazy" alt="Flacon de parfum Alliance au bouchon de nacre rose"><span>Parfums</span></a>
+    <a href="#soins"><img src="img/creme.webp" width="1440" height="1800" loading="lazy" alt="Pot de crème Alliance en verre dépoli, couvercle bordeaux"><span>Soins</span></a>
+    <a href="#cheveux"><img src="img/shampoing.webp" width="1440" height="1800" loading="lazy" alt="Flacon pompe bordeaux Alliance, perlé d’eau"><span>Cheveux</span></a>
+  </section>
+</div>
+
+<div data-vue="parfums" hidden>
+  <section class="couv rose">
+    <div class="scene fond"><img src="img/parfum.webp" width="1440" height="1800" alt="Flacon de parfum Alliance et une fleur de jasmin, sur fond rose"></div>
+    <h1 class="mot" style="--n:3.75">Parfums</h1>
+    <div class="scene devant"><img src="img/parfum-devant.webp" width="1440" height="1800" alt=""></div>
+    <div class="titres"><p class="accroche">Une odeur vous suit. Autant la choisir.</p>
+      <a class="btn" href="#envie">Trouver la mienne</a></div>
+  </section>
+  <section class="envie" id="envie">
+    <h2>Aujourd’hui, j’ai envie de</h2>
+    <div class="choix" role="tablist" aria-label="Envies">
+      <button role="tab" id="e1" aria-controls="r1" aria-selected="true">frais</button>
+      <button role="tab" id="e2" aria-controls="r2" aria-selected="false" tabindex="-1">fleuri</button>
+      <button role="tab" id="e3" aria-controls="r3" aria-selected="false" tabindex="-1">boisé</button>
+      <button role="tab" id="e4" aria-controls="r4" aria-selected="false" tabindex="-1">chaud</button>
+    </div>
+    <div class="reponses">
+      <p role="tabpanel" id="r1" aria-labelledby="e1">Citron, bergamote, feuille de menthe. Pour les matins pressés et les journées d’août.</p>
+      <p role="tabpanel" id="r2" aria-labelledby="e2" hidden>Jasmin, rose, fleur d’oranger. L’odeur d’un machmoum gardé toute la soirée.</p>
+      <p role="tabpanel" id="r3" aria-labelledby="e3" hidden>Cèdre, santal, vétiver. Net, calme, il reste près de la peau.</p>
+      <p role="tabpanel" id="r4" aria-labelledby="e4" hidden>Vanille, ambre, encens. Pour les soirs où l’on veut laisser une trace.</p>
+    </div>
+  </section>
+</div>
+
+<div data-vue="soins" hidden>
+  <section class="couv rose soins">
+    <div class="scene fond"><img src="img/creme.webp" width="1440" height="1800" alt="Pot de crème Alliance ouvert, couvercle bordeaux posé contre le verre"></div>
+    <h1 class="mot" style="--n:2.62">Soins</h1>
+    <div class="scene devant"><img src="img/creme-devant.webp" width="1440" height="1800" alt=""></div>
+    <div class="titres"><p class="accroche">Votre peau n’a pas besoin de dix produits</p>
+      <a class="btn" href="#boutique">Demander conseil</a></div>
+  </section>
+  <section class="cheveux" id="cheveux">
+    <div class="cote"><img src="img/shampoing.webp" width="1440" height="1800" loading="lazy" alt="Flacon pompe bordeaux Alliance, perlé d’eau"></div>
+    <div class="texte"><h2>Les cheveux aussi</h2>
+      <p>Shampoings, masques et huiles pour cheveux secs, bouclés, colorés ou fatigués par l’été.</p>
+      <p>Dites-nous comment vous les lavez et comment vous les séchez. On vous dira quoi changer, et quoi garder.</p></div>
+  </section>
+</div>
+</main>
+
+<footer id="boutique">
+  <h2>Venez sentir</h2>
+  <div><p>Alliance parfumerie<br>Adresse, horaires et téléphone à compléter</p>
+  <p class="petit">Site de démonstration. Visuels de présentation, à remplacer par les produits de la boutique.</p></div>
+</footer>
+<script src="app.js"></script>
+</body></html>
