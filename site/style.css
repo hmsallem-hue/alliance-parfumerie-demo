@@ -79,7 +79,7 @@ nav a{min-height:44px;display:flex;align-items:center;gap:.3em}nav a:hover{text-
 
 /* cosmetiques, apres le lever du jour */
 .jour{background:linear-gradient(#f1d9d3,#f6f2ee 34%);color:#3b121b;padding:clamp(40px,6vw,90px) var(--marge) clamp(64px,8vw,120px)}
-.jour h2{font-size:clamp(2.75rem,7vw,5.5rem)}.jour>p{margin-top:12px;max-width:34em;font-size:1.125rem}
+.jour h1,.jour h2{font-size:clamp(2.75rem,7vw,5.5rem)}.jour>p{margin-top:12px;max-width:34em;font-size:1.125rem}
 .jour ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(14px,3vw,48px);margin-top:44px}
 .jour li{text-align:center}.jour img{width:100%;max-width:330px;height:auto;margin:0 auto 14px}.jour .nom{margin:0;font-size:1.75rem;line-height:1.15}
 .aube .pano ul{padding-bottom:40px}
@@ -120,3 +120,6 @@ footer{background:var(--nuit);padding:64px var(--marge) max(48px,env(safe-area-i
 @media (prefers-reduced-motion:reduce){*,::before,::after{transition:none!important}}
 @media (max-width:899px){.fiche{padding-top:60px;background:linear-gradient(var(--ciel) 61px,var(--fond2) 61px)}.portrait{max-height:80svh}}
 @media (min-width:700px){.jour ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+[data-page=cosmetiques] header{color:#3b121b}[data-page=cosmetiques] .jour{padding-top:clamp(110px,14vw,170px)}
+@media (max-width:429px){.logo{font-size:1.25rem}nav{gap:14px;font-size:.9375rem}}
+@media (max-width:349px){:root{--marge:14px}nav{gap:10px;font-size:.875rem}.logo{font-size:1.0625rem}}

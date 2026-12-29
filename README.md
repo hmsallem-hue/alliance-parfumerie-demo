@@ -3,7 +3,7 @@
 Site de présentation pour la parfumerie Alliance Plus : film d’ouverture, douze parfums ASSAF, fiches et panier d’essai.
 Site statique sans dépendance ni compilation : ouvrir ou héberger le dossier `site/`.
 
-Accès : un code est demandé à l’ouverture (`site/acces.js`). Il écarte les curieux, sans protéger vraiment : les fichiers sont publics.
+Accès (`site/acces.js`) : un code de visite, valable une fois par appareil, et un code maître sans limite. Site statique : ce n’est pas une vraie protection, un autre appareil ou la navigation privée passent, et les fichiers sont publics.
 
 Parfums et prix : `site/donnees.js`. Un prix `null` affiche « Prix à confirmer » et retire le bouton d’ajout.
 
@@ -15,3 +15,5 @@ Notes des parfums : fiches publiques de la marque et de revendeurs, à faire val
 Polices : Bellefair et Jost, licence OFL (dans `site/fonts/`).
 
 Les anciennes démos restent dans l’historique git.
+
+Le client vendra des parfums et des produits cosmétiques : les cosmétiques n’ont pas encore de prix ni de fiche.

@@ -34,8 +34,9 @@ ${SCENES.map(s => { const L = PARFUMS.filter(p => p.scene === s.id); return `
     <picture>${s.id === 'minuit' ? '<source media="(min-width:900px)" srcset="img/pano-comete-large.webp" width="2400" height="1350">' : ''}<img src="img/${s.img}.webp" ${L.length === 2 ? 'width="1640" height="1640"' : L.length === 3 ? 'width="2400" height="1600"' : 'width="3040" height="1520"'} alt="" loading="lazy" decoding="async"></picture>
     <ul>${L.map(p => `<li><a href="#/parfum/${p.id}"><span class="place" aria-hidden="true"></span><span class="nom">${p.nom}</span><span class="taille">${p.ml} ml</span>${prix(p)}</a>${bouton(p)}</li>`).join('')}</ul>
   </div></div>
-</section>` }).join('')}
-<section class="jour" id="jour" aria-labelledby="t-jour"><h2 id="t-jour">Plein jour</h2><p>Le teint, les mains, les ongles : les soins et cosmétiques du moment à la boutique.</p>
+</section>` }).join('')}${jour('h2', 'Plein jour')}`
+const jour = (h, titre) => `
+<section class="jour" id="jour" aria-labelledby="t-jour"><${h} id="t-jour">${titre}</${h}><p>Le teint, les mains, les ongles : les soins et cosmétiques du moment à la boutique.</p>
   <ul>${JOUR.map(p => `<li><img src="img/${p.img}.webp" width="660" height="740" alt="${p.alt}" loading="lazy"><h3 class="nom">${p.nom}</h3><p>${p.texte}</p></li>`).join('')}</ul></section>`
 
 let filtre = 'Tous'
@@ -96,9 +97,9 @@ function aller() {
   const p = a === 'parfum' && par(b)
   const dessiner = () => {
     clearTimeout(boucle)
-    vue.innerHTML = p ? fiche(p) : a === 'parfums' ? parfums() : a === 'panier' ? page_panier() : accueil()
-    document.body.dataset.page = p ? 'fiche' : a === 'parfums' || a === 'panier' ? a : 'accueil'
-    document.title = (p ? p.nom + ', ' : a === 'parfums' ? 'Parfums, ' : a === 'panier' ? 'Panier, ' : '') + 'Alliance Plus'
+    vue.innerHTML = p ? fiche(p) : a === 'parfums' ? parfums() : a === 'cosmetiques' ? jour('h1', 'Cosmétiques') : a === 'panier' ? page_panier() : accueil()
+    document.body.dataset.page = p ? 'fiche' : ['parfums', 'cosmetiques', 'panier'].includes(a) ? a : 'accueil'
+    document.title = (p ? p.nom + ', ' : a === 'parfums' ? 'Parfums, ' : a === 'cosmetiques' ? 'Cosmétiques, ' : a === 'panier' ? 'Panier, ' : '') + 'Alliance Plus'
     scrollTo(0, 0); film()
     if (!premiere) vue.focus({ preventScroll: true }); premiere = false
   }
@@ -117,10 +118,12 @@ document.addEventListener('click', e => {
     garder(); vue.innerHTML = page_panier(); ($(`[data-${d.plus ? 'plus' : 'moins'}="${id}"]`) || $('.btn', vue)).focus()
   } else if ('commander' in d) { commande = true; panier = {}; garder(); vue.innerHTML = page_panier(); scrollTo(0, 0); vue.focus() }
 })
+const VU = 'Cette présentation a déjà été ouverte sur cet appareil. Demandez un nouveau code pour la revoir.'
 $('.porte').addEventListener('submit', async e => {
   e.preventDefault()
-  const ok = await ouvrir($('#code').value)
-  $('#faux').textContent = ok ? '' : 'Ce code n’est pas le bon. Vérifiez le message reçu avec le lien.'
-  if (ok) film.lancer?.(); else $('#code').select()
+  const r = await ouvrir($('#code').value)
+  $('#faux').textContent = r === 'ok' ? '' : r === 'deja' ? VU : 'Ce code n’est pas le bon. Vérifiez le message reçu avec le lien.'
+  if (r === 'ok') film.lancer?.(); else $('#code').select()
 })
+if (html.classList.contains('verrou') && dejaVu()) $('#faux').textContent = VU
 garder(); aller()
