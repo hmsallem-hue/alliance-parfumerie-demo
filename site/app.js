@@ -34,7 +34,9 @@ ${SCENES.map(s => { const L = PARFUMS.filter(p => p.scene === s.id); return `
     <picture>${s.id === 'minuit' ? '<source media="(min-width:900px)" srcset="img/pano-comete-large.webp" width="2400" height="1350">' : ''}<img src="img/${s.img}.webp" ${L.length === 2 ? 'width="1640" height="1640"' : L.length === 3 ? 'width="2400" height="1600"' : 'width="3040" height="1520"'} alt="" loading="lazy" decoding="async"></picture>
     <ul>${L.map(p => `<li><a href="#/parfum/${p.id}"><span class="place" aria-hidden="true"></span><span class="nom">${p.nom}</span><span class="taille">${p.ml} ml</span>${prix(p)}</a>${bouton(p)}</li>`).join('')}</ul>
   </div></div>
-</section>` }).join('')}`
+</section>` }).join('')}
+<section class="jour" id="jour" aria-labelledby="t-jour"><h2 id="t-jour">Plein jour</h2><p>Le teint, les mains, les ongles : les soins et cosmétiques du moment à la boutique.</p>
+  <ul>${JOUR.map(p => `<li><img src="img/${p.img}.webp" width="660" height="740" alt="${p.alt}" loading="lazy"><h3 class="nom">${p.nom}</h3><p>${p.texte}</p></li>`).join('')}</ul></section>`
 
 let filtre = 'Tous'
 const parfums = () => `

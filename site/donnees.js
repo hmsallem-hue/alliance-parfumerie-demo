@@ -42,3 +42,12 @@ const SCENES = [
   { id: 'lune', img: 'pano-frankel', titre: 'Clair de lune', texte: 'La famille Frankel, trois eaux de parfum en grand format de 200 ml.' },
   { id: 'aube', img: 'pano-rose', titre: 'L’aube', texte: 'Fleur de cerisier, fleur d’oranger, jasmin : le côté des fleurs.' },
 ]
+// Produits montrés par la boutique sur Instagram (__alliance.plus__). Prix non donnés.
+const JOUR = [
+  { img: 'coffret-laverne', nom: 'Laverne', texte: 'Coffret parfum en forme de sac', alt: 'Coffret rose en forme de sac, poignée nouée d’un foulard' },
+  { img: 'base-topface', nom: 'Topface', texte: 'Base Vitamin Balm, SPF 50', alt: 'Tube rose de base de teint' },
+  { img: 'ongles-manino', nom: 'Manino', texte: 'Faux ongles Super Gel', alt: 'Trois boîtes de faux ongles' },
+  { img: 'mains-sence', nom: 'Sence', texte: 'Masque pour les mains au karité', alt: 'Sachet rose de masque pour les mains' },
+  { img: 'yeux-garnier', nom: 'Garnier', texte: 'Masque yeux Hydra Bomb', alt: 'Sachet doré de masque pour les yeux' },
+  { img: 'vitamine-sence', nom: 'Sence', texte: 'Ampoules visage à la vitamine C', alt: 'Boîte d’ampoules à la vitamine C' },
+]

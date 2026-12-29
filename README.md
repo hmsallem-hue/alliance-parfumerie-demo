@@ -10,6 +10,7 @@ Parfums et prix : `site/donnees.js`. Un prix `null` affiche « Prix à confirmer
 À compléter avant une vraie mise en ligne : sept prix, adresse, horaires, téléphone, réception des commandes, accord de la marque ASSAF.
 
 Images : étuis reconstitués à partir des photos de la boutique (étiquettes et reflets retirés), puis mis en scène en 3D. Côtés des étuis simplifiés ; bord gauche du motif de Frankel Aventus redessiné, il était caché sur la photo.
+Section « Plein jour » : six produits détourés depuis les vidéos publiques Instagram `__alliance.plus__`. Accord de la boutique à obtenir.
 Notes des parfums : fiches publiques de la marque et de revendeurs, à faire valider par la boutique.
 Polices : Bellefair et Jost, licence OFL (dans `site/fonts/`).
 
