@@ -1,13 +1,16 @@
-# Alliance parfumerie : démo
+# Alliance Plus : démo
 
-Trois couvertures (accueil, parfums, soins) pour présenter le projet au client.
+Site de présentation pour la parfumerie Alliance Plus : film d’ouverture, douze parfums ASSAF, fiches et panier d’essai.
 Site statique sans dépendance ni compilation : ouvrir ou héberger le dossier `site/`.
 
 Accès : un code est demandé à l’ouverture (`site/acces.js`). Il écarte les curieux, sans protéger vraiment : les fichiers sont publics.
 
-À compléter avant une vraie mise en ligne : adresse, horaires, téléphone, photos des produits de la boutique.
+Parfums et prix : `site/donnees.js`. Un prix `null` affiche « Prix à confirmer » et retire le bouton d’ajout.
 
-Images : visuels de présentation générés par IA (Lovable, 25 décembre 2026), étiquettes retouchées au nom Alliance. Ce ne sont pas des produits réels.
-Polices : Bodoni Moda et Ysabeau, licence OFL (dans `site/fonts/`).
+À compléter avant une vraie mise en ligne : sept prix, adresse, horaires, téléphone, réception des commandes, accord de la marque ASSAF.
 
-L’ancienne démo reste dans l’historique git, commit `f0d3b60`.
+Images : étuis reconstitués à partir des photos de la boutique (étiquettes et reflets retirés), puis mis en scène en 3D. Côtés des étuis simplifiés ; bord gauche du motif de Frankel Aventus redessiné, il était caché sur la photo.
+Notes des parfums : fiches publiques de la marque et de revendeurs, à faire valider par la boutique.
+Polices : Bellefair et Jost, licence OFL (dans `site/fonts/`).
+
+Les anciennes démos restent dans l’historique git.
