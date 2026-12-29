@@ -66,7 +66,8 @@ header :focus-visible{outline-color:var(--bord)}
 .etiquettes{padding:clamp(64px,9vw,136px) 0 clamp(56px,7vw,110px)}
 .etiquettes h2,.intro{padding:0 var(--marge)}
 .intro{font-size:1.25rem;margin:16px 0 clamp(28px,4vw,52px)}
-.tablette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ombre)}
+.etiquettes,.enseigne{overflow-x:clip}
+.tablette{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ombre)}
 .tablette a{display:flex;flex-direction:column;height:100%;text-decoration:none;overflow:clip}
 .tablette img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .35s var(--sortie)}
 .bord{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--bord);padding:18px 20px 22px;border-top:5px solid var(--ombre)}
@@ -161,7 +162,7 @@ footer :focus-visible,.enseigne :focus-visible,.coffrets :focus-visible{outline-
   .tablette li{flex:0 0 72vw;scroll-snap-align:start}
   .coffrets,.masques,footer{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
   .sac{grid-row:auto}.sac img{aspect-ratio:4/5}
-  .toile{aspect-ratio:5/4}
+  .toile{aspect-ratio:5/4;min-height:0}
   .cadeau,footer>div{padding-inline:var(--marge)}
   .sachets{grid-column:1;grid-row:auto;margin:44px -6vw 24px}
   footer img{aspect-ratio:1/1.05}
