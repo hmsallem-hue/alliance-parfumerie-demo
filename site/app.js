@@ -127,3 +127,9 @@ $('.porte').addEventListener('submit', async e => {
 })
 if (html.classList.contains('verrou') && dejaVu()) $('#faux').textContent = VU
 garder(); aller()
+// Lien direct : ?code=… remplit et valide le code, puis l'efface de l'adresse.
+const codeDuLien = new URLSearchParams(location.search).get('code')
+if (codeDuLien) {
+  history.replaceState(null, '', location.pathname + location.hash)
+  if (html.classList.contains('verrou')) { $('#code').value = codeDuLien; $('.porte').requestSubmit() }
+}
